@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard admin-bg">
+    <video autoplay muted loop class="bg-video">
+    <source src="videos/admin-bg.mp4" type="video/mp4">
+</video>
+
+
+
+<div class="nav">
+    <h2>👨‍💼 Admin Dashboard</h2>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+    <!-- CALENDAR -->
+    <div class="card">
+        <h3>📅 Event Calendar</h3>
+        <div id="calendar"></div>
+    </div>
+
+    <!-- ADD EVENT (ADMIN ONLY) -->
+    <div class="card admin-form">
+        <h3>➕ Add New Event</h3>
+
+        <input type="date" id="eventDate">
+        <input type="text" id="customer" placeholder="Customer Name">
+        <select id="type">
+            <option value="birthday">Birthday</option>
+            <option value="marriage">Marriage</option>
+            <option value="reception">Reception</option>
+            <option value="fest">College Fest</option>
+        </select>
+        <input type="text" id="address" placeholder="Event Address">
+        <input type="number" id="days" placeholder="Number of Days">
+        <input type="text" id="payment" placeholder="Payment (Prepaid/Postpaid)">
+        <textarea id="desc" placeholder="Event Description"></textarea>
+
+        <button class="glow-btn" onclick="addEvent()">Add Event</button>
+    </div>
+
+</div>
+
+<div class="event-details-section">
+    <h3>📌 Event Details</h3>
+    <div id="eventDetails"></div>
+</div>
+
+<script src="script.js"></script>
+<script>renderCalendar();</script>
+</body>
+</html>

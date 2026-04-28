@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Worker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard worker-bg">
+    <video autoplay muted loop class="bg-video">
+    <source src="videos/worker-bg.mp4" type="video/mp4">
+</video>
+
+
+
+<div class="nav">
+    <h2>👷 Worker Dashboard</h2>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h3>📅 Event Calendar</h3>
+        <div id="calendar"></div>
+    </div>
+</div>
+
+<div class="event-details-section">
+    <h3>📌 Event Details</h3>
+    <div id="eventDetails"></div>
+</div>
+
+<script src="script.js"></script>
+<script>renderCalendar(false);</script>
+</body>
+</html>
